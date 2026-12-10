@@ -7,6 +7,7 @@ import { injectIntl } from "react-intl";
 import { Grid, Checkbox, FormControlLabel } from "@material-ui/core";
 
 import {
+  SearchFilterOptions,
   withModulesManager,
   decodeId,
   PublishedComponent,
@@ -427,7 +428,7 @@ class UserFilter extends Component {
             module="policy"
             id="PolicyFilter.showDeleted"
             field={
-              <Grid item xs={2} className={classes.item}>
+              <SearchFilterOptions>
                 <FormControlLabel
                   control={
                     <Checkbox
@@ -438,7 +439,7 @@ class UserFilter extends Component {
                   }
                   label={formatMessage(intl, "admin", "UserFilter.showDeleted")}
                 />
-              </Grid>
+              </SearchFilterOptions>
             }
           />
         </Grid>
